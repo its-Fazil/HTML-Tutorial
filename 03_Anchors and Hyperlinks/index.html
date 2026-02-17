@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Anchors and Hyperlinks</title>
+  </head>
+  <body>
+    <h1>Anchors and Hyperlinks</h1>
+
+    <!-- Link To Another Site -->
+    <h2>Link To Another Site</h2>
+    <a href="https://www.google.com">GOOGLE</a>
+
+    <p>
+      To denote that this link leads to an <b>external website</b> , [use "rel"
+      attribute]
+    </p>
+    <a href="https://www.google.com" rel="external">GOOGLE</a>
+
+    <p>
+      You can link to a site that uses a protocol other than HTTP,For Example,to
+      link to an ftp site,you can do,
+    </p>
+    <a href="ftp://example.com/">This could be a link to a FTP site</a>
+    <hr />
+    <!-- Link To an Anchor -->
+    <h2>Link To an Anchor</h2>
+    <h3>Table of Content</h3>
+    <a href="#first"> First Topic </a>
+    <a href="#second"> Second Topic </a>
+    <a href="#third"> Third Topic </a>
+    <a href="#fourth"> Fourth Topic </a>
+    <a href="#fifth"> Fifth Topic </a>
+
+    <h4 id="first">First Topic</h4>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem dolorum
+      repudiandae quas porro modi minus fugit officiis facilis beatae veritatis
+      quo adipisci, veniam eveniet minima incidunt? Commodi labore nemo saepe!
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores ratione
+      nostrum aliquid possimus, itaque illum laboriosam eligendi adipisci quis
+      amet, nemo dolor tempora voluptates excepturi voluptas. A dolore autem
+      impedit?
+    </p>
+
+    <h4 id="second">Second Topic</h4>
+    <p>
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium
+      quisquam nulla commodi incidunt ipsam, veritatis corrupti nemo quos
+      corporis dolore temporibus facilis voluptate distinctio, magni quam esse!
+      Quidem, eos.
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis, saepe
+      veniam corporis incidunt, possimus aperiam id laudantium molestiae atque
+      ad est consequatur eius, non quam corrupti nulla hic ea dicta?
+    </p>
+
+    <h4 id="third">Third Topic</h4>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis, saepe
+      veniam corporis incidunt, possimus aperiam id laudantium molestiae atque
+      ad est consequatur eius, non quam corrupti nulla hic ea dicta?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis, saepe
+      veniam corporis incidunt, possimus aperiam id laudantium molestiae atque
+      ad est consequatur eius, non quam corrupti nulla hic ea dicta?
+    </p>
+
+    <h4 id="fourth">Fourth Topic</h4>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis, saepe
+      veniam corporis incidunt, possimus aperiam id laudantium molestiae atque
+      ad est consequatur eius, non quam corrupti nulla hic ea dicta?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid saepe
+      excepturi tenetur animi adipisci vel cumque ullam neque assumenda quam?
+      Sint, maiores? Nemo sed est maxime omnis eos illo laudantium.
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. A cumque eum quis
+      vel sequi error sed sunt molestiae. Repellendus itaque voluptatibus,
+      labore cupiditate minima consectetur? Reprehenderit minima impedit iure
+      reiciendis!
+    </p>
+
+    <h4 id="fifth">Fifth Topic</h4>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis, saepe
+      veniam corporis incidunt, possimus aperiam id laudantium molestiae atque
+      ad est consequatur eius, non quam corrupti nulla hic ea dicta?
+    </p>
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis, saepe
+      veniam corporis incidunt, possimus aperiam id laudantium molestiae atque
+      ad est consequatur eius, non quam corrupti nulla hic ea dicta?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis, saepe
+      veniam corporis incidunt, possimus aperiam id laudantium molestiae atque
+      ad est consequatur eius, non quam corrupti nulla hic ea dicta?
+    </p>
+
+    <hr />
+
+    <!-- Link to a page on the same site -->
+
+    <h2>Link to a page on the same site</h2>
+    <p>you can use <b>Relative path</b> to link a pages on the same website</p>
+    <a href="about.html">About</a>
+
+    <hr />
+
+    <!-- Link that dials a number -->
+
+    <h2>Link that dials a number</h2>
+    <p>
+      If the value of the href-attribute begins with tel:, your device will dial
+      the number when you click it. This works on mobile devices or on
+      computers/tablets running software – like Skype or FaceTime – that can
+      make phone calls.
+    </p>
+    <a href="tel:9999999999">Call us</a>
+    <p>
+      Most devices and programs will prompt the user in some way to confirm the
+      number they are about to dial.
+    </p>
+
+    <hr />
+
+    <!-- Open link in a New Tab -->
+
+    <h2>Open link in a New Tab</h2>
+    <a href="https://google.com" rel="noopener noreferrer" target="_blank"
+      >GOOGLE</a
+    >
+    <p>
+      The target attribute specifies where to open the link. By setting it to
+      <b>_blank,</b> you tell the browser to open it in a new tab or window (per
+      user preference).
+    </p>
+    <h3>SECURITY VULNERABILITY WARNING!</h3>
+    <p>
+      Using <b>target= "_blank"</b> gives the opening site partial access to the
+      window.opener object via JavaScript, which allows that page to then access
+      and change the window.opener.location of your page and potentially
+      redirect users to malware or phishing sites.
+    </p>
+    <p>
+      Whenever using this for pages you do not control, add rel= "noopener" to
+      your link to prevent the window.opener object from being sent with the
+      request.
+    </p>
+    <p>
+      Currently, Firefox does not support noopener, so you will need to use
+      <b>rel="noopener noreferrer"</b> for maximum effect.
+    </p>
+
+    <hr />
+    <!-- Links that runs email client -->
+
+    <h2>Links that runs email client</h2>
+    <h3>Basic Usage</h3>
+    <p>
+      If the value of the href-attribute begins with <b>mailto:</b> it will try to open
+      an email client on click:
+    </p>
+    <a href="mailto:example@gmail.com">Link to Mail</a>
+    
+    <h3>Cc and Bcc</h3>
+    <p>You can also add addresses for cc- or bcc-recipients using the following syntax:</p>
+    <a href="mailto:example@example.com?cc=john@example.com&bcc=jane@example.com">Send email</a>
+
+    <h3>Subject and body text</h3>
+
+    <p>You can populate the subject and body for the new email as well</p>
+    <a href="mailto:example@example.com?subject=Example+subject&body=Message+text">Send email</a>
+    <p>Those values must be URL encoded</p>
+  </body>
+</html>

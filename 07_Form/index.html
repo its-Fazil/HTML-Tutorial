@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>HTML Forms</title>
+  </head>
+  <body>
+    <h1>HTML Forms</h1>
+
+    <form
+      action="https://httpbin.org/get"
+      method="get"
+      enctype="multipart/form-data"
+      autocomplete="off"
+    >
+      <!-- Text Input -->
+      <div>
+        <label for="name">Name :</label>
+        <input type="text" id="name" name="name" minlength="3" maxlength="20" />
+      </div>
+      <br />
+
+      <!-- Email input -->
+      <div>
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" />
+      </div>
+      <br />
+
+      <!-- Password input -->
+      <div>
+        <label for="pwd">Password :</label>
+        <input type="password" id="pwd" name="password" />
+      </div>
+      <br />
+
+      <!-- Number Input -->
+      <div>
+        <label for="age">Age :</label>
+        <input type="number" id="age" min="18" max="100" step="5" name="age" />
+      </div>
+      <br />
+
+      <!-- Date input -->
+      <div>
+        <label for="dob">Date Of Birth :</label>
+        <input type="date" id="dob" name="DOB" />
+      </div>
+      <br />
+
+      <!-- Time Input -->
+      <div>
+        <label for="tob">Time Of Birth :</label>
+        <input type="time" id="tob" name="TOB" />
+      </div>
+      <br />
+
+      <!-- Month -->
+      <div>
+        <label for="Month">Select Month</label>
+        <input type="month" id="month" name="month" />
+      </div>
+      <br />
+
+      <!-- Week Input -->
+      <div>
+        <label for="week">Select Week</label>
+        <input type="week" name="week" id="week" />
+      </div>
+      <br />
+
+      <!-- Datetime input -->
+      <div>
+        <label for="datetime">Datetime</label>
+        <input type="datetime" name="datetime" id="datetime" />
+      </div>
+      <br />
+
+      <!-- datetime-local input -->
+      <div>
+        <label for="datetime_local">Datetime_local</label>
+        <input
+          type="datetime-local"
+          name="datetime_local"
+          id="datetime_local"
+        />
+      </div>
+      <br />
+
+      <!-- Hidden Input -->
+      <div>
+        <label for="hidden">Hidden</label>
+        <input type="hidden" name="hidden" />
+      </div>
+      <br />
+
+      <!-- Range Input -->
+      <div>
+        <label for="range">Range</label>
+        <input type="range" name="range" id="range" value="10" min="0" max="100" />
+      </div>
+      <br>
+
+      <!-- tel Input -->
+      <div>
+        <label for="mobileNumber">Mobile Number :</label>
+        <input type="tel" id="mobileNumber" name="Mobile Number" />
+      </div>
+      <br />
+
+      <!-- select optgrout option  -->
+      <div>
+        <label for="qualification">Qualification :</label>
+        <select name="qualification" id="qualification">
+          <optgroup label="School">
+            <option value="10TH">10TH</option>
+            <option value="12TH">12TH</option>
+          </optgroup>
+
+          <optgroup label="Degree">
+            <option value="BSC">BSC</option>
+            <option value="BBA">BBA</option>
+            <option value="BCA">BCA</option>
+          </optgroup>
+
+          <optgroup label="Engineering">
+            <option value="Civil">Civil</option>
+            <option value="Computer">Computer</option>
+            <option value="Mechanical">Mechanical</option>
+          </optgroup>
+        </select>
+      </div>
+      <br />
+
+      <!-- color input + Datalist -->
+      <div>
+        <label for="color">Favourite Color</label>
+        <input
+          type="color"
+          value="#000000"
+          list="colors"
+          id="color"
+          name="favouriteColor"
+        />
+        <datalist id="colors">
+          <option value="#ff0000">Red</option>
+          <option value="#ff00dd">Pink</option>
+          <option value="#00ff00">Green</option>
+          <option value="#0000ff">Blue</option>
+        </datalist>
+      </div>
+      <br />
+
+      <!-- Url Input -->
+      <div>
+        <label for="url">Enter URL</label>
+        <input type="url" name="url" id="url" />
+      </div>
+      <br />
+
+      <!-- File Input -->
+      <div>
+        <label for="profilepic">Profile Pic :</label>
+        <input type="file" name="image" id="profilepic" accept=".jpg" />
+      </div>
+
+      <!-- Fieldset + legend Grouping input + radio input -->
+      <fieldset>
+        <legend>Gender</legend>
+
+        <input type="radio" name="gender" id="male" checked value="Male" />
+        <label for="male">Male</label>
+
+        <input type="radio" name="gender" id="female" value="Female" />
+        <label for="female">Female</label>
+      </fieldset>
+      <br />
+
+      <!-- checkbox input -->
+      <fieldset>
+        <legend>Favourite Fruits</legend>
+
+        <label for="mango">
+          <input
+            type="checkbox"
+            name="fruits"
+            id="mango"
+            value="Mango"
+          />Mango </label
+        ><br />
+
+        <label for="apple">
+          <input
+            type="checkbox"
+            name="fruits"
+            id="apple"
+            value="Apple"
+          />Apple </label
+        ><br />
+
+        <label for="orange">
+          <input
+            type="checkbox"
+            name="fruits"
+            id="orange"
+            value="Orange"
+          />Orange </label
+        ><br />
+
+        <label for="pineapple">
+          <input
+            type="checkbox"
+            name="fruits"
+            id="pineapple"
+            value="Pineapple"
+          />Pineapple </label
+        ><br />
+
+        <label for="banana">
+          <input
+            type="checkbox"
+            name="fruits"
+            id="banana"
+            value="Banana"
+          />Banana </label
+        ><br />
+      </fieldset>
+      <br />
+
+      <!-- textarea input -->
+      <div>
+        <label for="bio">Bio</label><br />
+        <textarea name="bio" id="bio" rows="5" cols="30"> </textarea>
+      </div>
+      <button>Submit</button>
+    </form>
+
+    <h2>Output Element</h2>
+    <form
+      id="form1"
+      name="form1"
+      oninput="out1.value = parseInt(in1.value, 10) + parseInt(in2.value, 10)"
+    >
+      <fieldset>
+        <legend>Output Example</legend>
+        <label for="in1">Input One</label>
+        <input type="number" id="in1" name="in1" value="0" />
+        <br />
+        +
+        <br />
+        <label for="in2">Input Two</label>
+        <input type="number" id="in2" name="in2" value="0" />
+      </fieldset>
+    </form>
+    <!--[for] attribute enables out1 to display calculations for in1 and in2.-->
+    <!--[form] attribute designates form1 as the form owner of out1 even if it isn't a descendant.-->
+    <output name="out1" for="in1 in2" form="form1">0</output>
+  </body>
+</html>

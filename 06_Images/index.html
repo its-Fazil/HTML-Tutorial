@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width ,initial-scale=1.0" />
+    <title>Images</title>
+  </head>
+  <body>
+    <h1>Images</h1>
+    <h2>Creating an image</h2>
+    <p>To add an image to a page, use the <b>img</b> tag.</p>
+    <p>
+      Image tags <b>(img)</b> do not have closing tags. The two main attributes
+      you give to the img tag are <b>src</b>, the image source and <b>alt</b>,
+      which is alternative text describing the image.
+    </p>
+    <img
+      src="images/camera.jpg"
+      alt="Hello World"
+      width="250px"
+      height="400px"
+    />
+    <hr />
+    <p>You can also get images from a web URL:</p>
+    <img
+      src="https://images.pexels.com/photos/2273486/pexels-photo-2273486.jpeg"
+      alt="fetch from pexels website url "
+      width="500px"
+    />
+    <hr />
+
+    <h2>Image Map</h2>
+    <img src="images/shape.gif" alt="shape" usemap="#shapes" />
+    <map name="shapes">
+      <area
+        shape="polygon"
+        coords="79,6,5,134,153,134"
+        href="https://www.bing.com/search?q=what%20is%20polygon&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=what%20is%20polygon&sc=12-15&sk=&cvid=9820D85FC1EA4286B554EFD4DE708F79"
+        alt="polygon"
+      />
+
+      <area
+        shape="rectangle"
+        coords="177,6,306,134"
+        href="https://www.bing.com/search?q=what%20is%20rectangle&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=what%20is%20rectangle&sc=12-17&sk=&cvid=01B8D8480E7C4074BB3C51430420A398"
+        alt="rectangle"
+      />
+
+      <area
+        shape="circle"
+        coords="397,71,65"
+        href="https://www.bing.com/search?q=what%20is%20circle&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=what%20is%20circle&sc=12-14&sk=&cvid=80A8B4E6C6E947368A48E9947BB3BDFA"
+        alt="circle"
+      />
+    </map>
+    <h2>Resposive Images</h2>
+    <picture>
+      <source >
+      <img src="" alt="">
+    </picture>
+  </body>
+</html>

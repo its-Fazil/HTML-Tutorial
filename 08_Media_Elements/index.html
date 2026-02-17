@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Audio Tag & Video Tag</title>
+  </head>
+  <body>
+    <h1>Audio Tag & Video Tag</h1>
+    <p>
+      HTML5 provides a new standard for embedding an audio file on a web page.
+    </p>
+    <p>
+      You can embed an audio file to a page using the
+      <b>&lt;audio&gt;</b> element:
+    </p>
+    <hr />
+    <audio src="./asset/audio.mp3" controls autoplay loop muted>
+      Your browser does not support the <code>audio</code> element.
+    </audio>
+
+    <!-- audio element with source tag -->
+    <h2>
+      Audio element with
+      <source />
+      tag
+    </h2>
+    <audio controls>
+      <source src="./asset/audio.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element
+    </audio>
+
+    <!-- audio tag with subtitle -->
+    <!-- Audio playback with captions -->
+    <audio src="asset/audio.mp3" controls>
+      <track kind="captions" src="foo.en.vtt" srclang="en" label="English" />
+      <track kind="captions" src="foo.sv.vtt" srclang="sv" label="Svenska" />
+    </audio>
+
+    <hr />
+    <br /><br />
+    <h2>Video Tag</h2>
+    <p>
+      You can embed also a video to a webpage using the
+      <b>&lt;video&gt;</b> element:
+    </p>
+    <video
+      src="asset/video.mp4"
+      width="400px"
+      height="300px"
+      controls
+      muted
+      loop
+      poster="asset/building.jpg"
+    ></video>
+
+    <!-- video tag with source tag -->
+
+    <!-- <video width="500" height="700" controls>
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+    </video> -->
+  </body>
+</html>

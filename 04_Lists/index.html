@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>HTML LIST</title>
+  </head>
+  <body>
+    <h1>HTML LIST</h1>
+    <p>
+      HTML offers three ways for specifying lists:
+      <br /><br />ordered lists, (Ordered lists use ordinal sequences to
+      indicate the order of list elements) <br /><br />unordered lists, (
+      unordered lists use a defined symbol such as a bullet to list elements in
+      no designated order) <br /><br />description lists. (description lists use
+      indents to list elements with their children.), and <br /><br />This topic
+      explains the implementation and combination of these lists in HTML markup.
+    </p>
+    <h2>Ordered List</h2>
+    <ol>
+      <li>Product</li>
+      <li>Another Product</li>
+      <li>Yet Another Product</li>
+    </ol>
+    <h3>Changing the Number</h3>
+    <p>With <b> Start Attribute </b></p>
+    <ol start="10">
+      <li>Product</li>
+      <li>Another Product</li>
+      <li>Yet Another Product</li>
+      <li>Another Product 1</li>
+      <li>Another Product 2</li>
+    </ol>
+    <h4>Value Attribute only accept numbers</h4>
+
+    <ol start="10">
+      <li>Product</li>
+      <li>Another Product</li>
+      <li value="1">Yet Another Product</li>
+      <li>Another Product 1</li>
+      <li>Another Product 2</li>
+    </ol>
+
+    <h4>Reversed Attribute</h4>
+    <ol reversed>
+      <li>Product</li>
+      <li>Another Product</li>
+      <li>Yet Another Product</li>
+      <li>Another Product 1</li>
+      <li>Another Product 2</li>
+    </ol>
+
+    <p><mark> type=A|a|i|I|1 </mark></p>
+
+    <hr />
+
+    <h2>Undered List</h2>
+    <ul>
+      <li>Unordered 1</li>
+      <li>Unordered 2</li>
+      <li>Unordered 3</li>
+      <li>Unordered 4</li>
+    </ul>
+    <hr />
+    <h2>Nested List</h2>
+    <ul>
+      <li>Unordered 1</li>
+      <li>Unordered 2</li>
+      <ul>
+        <li>Unordered 2.1</li>
+        <li>Unordered 2.2</li>
+        <li>Unordered 2.3</li>
+      </ul>
+      <li>Unordered 3</li>
+    </ul>
+    <hr>
+    <h3>Nesting Different types of List</h3>
+    <ol>
+        <li>One</li>
+        <li>Two</li>
+        <ul>
+            <li>Undered 1</li>
+            <li>Undered 2</li>
+        </ul>
+        <li>Three</li>
+    </ol>
+    <hr>
+    <h2>Description List</h2>
+    <dl>
+        <dt>HTML</dt>
+        <dd>HTML is a Markup Language</dd>
+        <dt>CSS</dt>
+        <dd>Css Stands for Casding Style Sheet</dd>
+        <dd>It Used For Styling</dd>
+
+    </dl>
+    <hr>
+  </body>
+</html>
